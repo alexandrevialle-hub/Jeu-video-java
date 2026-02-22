@@ -1,0 +1,14 @@
+roomis Tuileries
+roomhas pique-nique
+roomhasnot boussole
+prendre pique-nique
+playerhas pique-nique
+manger pique-nique
+aller sud
+roomis Champs-Elysées
+regarder
+aller ouest
+roomis Tour Eiffel
+parler
+retour
+roomis Champs-Elysées

@@ -1,0 +1,77 @@
+roomis Tuileries
+parler
+roomhas pique-nique
+prendre pique-nique
+playerhas pique-nique
+manger pique-nique
+playerhasnot pique-nique
+aller sud-est
+roomis Louvre
+roomhas portail
+prendre portail
+aller bas
+roomis Carrières
+roomhas fange
+prendre fange
+boire fange
+alea Champs-Elysées
+aller haut
+roomis Champs-Elysées
+alea
+roomhasnot chocolat
+charger portail
+aller ouest
+roomis Tour Eiffel
+parler
+playerhas clé-argent
+inventaire
+débloquer haut
+aller haut
+roomis Tour Eiffel sommet
+roomhas Kamutoke
+prendre Kamutoke
+débloquer bas
+aller bas
+roomis Tour Eiffel
+aide
+déposer clé-argent
+aller sud
+roomis Notre-Dame
+parler
+donner Kamutoke
+playerhasnot Kamutoke
+playerhas clé-or
+aller ouest
+roomis Halles
+roomhas pomme
+roomhas potion
+regarder pomme
+prendre pomme
+playerhas pomme
+manger pomme
+prendre potion
+boire potion
+regarder
+aller bas
+roomis Metro
+parler
+aller est
+roomis Egouts
+roomhas sablier
+prendre sablier
+roomhasnot boussole
+aller ouest
+roomis Metro
+donner sablier
+activer portail
+playerhasnot portail
+roomis Champs-Elysées
+aller est
+roomis Louvre
+retour
+roomis Champs-Elysées
+aller sud
+roomis Gare
+débloquer est
+aller est
+roomis Esiee

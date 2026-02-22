@@ -1,0 +1,23 @@
+roomis Tuileries
+roomhas pique-nique
+aller sud
+roomis Champs-Elysées
+aller ouest
+roomis Tour Eiffel
+parler
+débloquer haut
+aller haut
+roomis Tour Eiffel sommet
+prendre kamutoke
+débloquer bas
+aller bas
+roomis Tour Eiffel
+aller sud
+roomis Notre-Dame
+parler
+donner Kamutoke
+aller est
+roomis Gare
+débloquer est
+aller est
+roomis Esiee
